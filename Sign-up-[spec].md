@@ -22,11 +22,28 @@ This page will be displayed when the user clicks the “Sign up” button on the
 - The user will type text to **Item 1** to enter username information. The username must be in 4 - 30 characters. If the user is longer than 30 characters or less 4 characters error message will be shown (after click **Item 6**).
 - The user will type text to **Item 2** to enter fullname information. The fullname must be in 4 - 30 characters. If the user is longer than 30 characters or less 4 characters error message will be shown (after click **Item 6**).
 - The user will type text to **Item 3** to enter password information. The password must be in 2 - 20 characters. If the user is longer than 20 characters or less 2 characters error message will be shown (after click **Item 6**).
-- The user will type text to Item-5 to enter confirm password information. The confirmed password must be matched with the password, if not an error message will be shown (after click **Item 6**).
-- When Item-6 is clicked: 
+- The user will type text to **Item 4** to enter confirm password information. The confirmed password must be matched with the password, if not an error message will be shown (after click **Item 6**).
+- If one of the errors below occurred and after click **Item 6**, **Item 5** will show list errors occurred and the line under each field change to red color. When user tries to input field again, **Item 5** will be hidden.
+- When **Item 6** is clicked: 
     - Register information will be sent to the server.
     - If there is no text in 1 of 4 fields in the sign up form, the registered information will not be submitted.
     - If the username already exists or the password is not matched with the confirmed password, the registered information will be not submitted.
     - If the username or email hasn't existed and the password matches the confirmed password, the user will be redirected to the login page.
 - When **Item 7** is clicked, the user will be redirected to the Login page.
 
+## Error
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-49ebed94-7fff-50b0-5534-d6d978fe6929"><div dir="ltr" style="margin-left:0.75pt;" align="left">
+
+Error code | Error message | Occur Condition | Note
+-- | -- | -- | --
+S001 | Username must be in 4 - 30 characters | When the user input username longer than 30 characters or less 4 characters.|  
+S002 | Fullname must be in 4 - 30 characters | When the user input fullname longer than 30 characters or less 4 characters. |  
+S003 | Password must be in 2 - 20 characters | When the user input password longer than 20 characters or less 2 characters. |  
+S004 | Password did not match confirmation ! | When the user input two fields password, confirm password unmatched !|  
+S005 | Username already exists ! | When the user input username exist. |  
+</div></b><!--EndFragment-->
+</body>
+</html>
