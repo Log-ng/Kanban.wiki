@@ -1,4 +1,4 @@
-# Home 
+# Home page
 
 ## Screen
 |      Site position   |      |
