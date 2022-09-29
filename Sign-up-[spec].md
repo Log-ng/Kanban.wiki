@@ -20,9 +20,9 @@ This page will be displayed when the user clicks the “Sign up” button on the
 ## Operations
 - When users access this page, if the user successfully registered, the user will be redirected to the Login page.
 - The user will type text to **Item 1** to enter username information. The username must be in 4 - 30 characters. If the user is longer than 30 characters or less 4 characters error message will be shown (after click **Item 6**).
-- The user will type text to **Item 2** to enter fullname information. The fullname must be in 4 - 30 characters. If the user is longer than 30 characters or less 4 characters error message will be shown (after click **Item 6**)..
-- The user will type text to **Item 3** to enter password information. The password must be in 2 - 20 characters. If the user is longer than 20 characters or less 2 characters error message will be shown (after click **Item 6**)..
-- The user will type text to Item-5 to enter confirm password information. The confirmed password must be matched with the password, if not an error message will be shown (after click **Item 6**)..
+- The user will type text to **Item 2** to enter fullname information. The fullname must be in 4 - 30 characters. If the user is longer than 30 characters or less 4 characters error message will be shown (after click **Item 6**).
+- The user will type text to **Item 3** to enter password information. The password must be in 2 - 20 characters. If the user is longer than 20 characters or less 2 characters error message will be shown (after click **Item 6**).
+- The user will type text to Item-5 to enter confirm password information. The confirmed password must be matched with the password, if not an error message will be shown (after click **Item 6**).
 - When Item-6 is clicked: 
     - Register information will be sent to the server.
     - If there is no text in 1 of 4 fields in the sign up form, the registered information will not be submitted.
