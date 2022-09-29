@@ -11,8 +11,8 @@
 
 # Item descriptions
 	
-- Item 1: Setting icon
-- Item 2: Button logout
+- **Item 1:** Setting icon
+- **Item 2:** Button logout
 
 # Operations
 
