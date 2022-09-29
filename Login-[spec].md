@@ -16,19 +16,24 @@ Besides, user can access to sign up page to register account by clicking on butt
 
 ## Item description
 * **Item 1:** Username input field
+
 * **Item 2:** Password input field
+
 * **Item 3:** Login button
+
 * **Item 4:** Error notification
+
 * **Item 5:** Sign up button
 
-
-
 ## Item operations:
+
 * When user access this page:
   * If user has not logged in yet, this page will be shown. If user try to access another page, user will be redirected to Login page.
   * If user has logged in, user will be redirected to Main page.
   * **Item 4** are hidden. If there is an error of username input field or password input filed **Item 4** will be shown.
+
 * User enter username in **Item 1** and password in **Item 2**.
+
 * When user click on **Item 3**, login information will be sent for authentication.
   * If email and password matched, user will be redirected to Main page.
   * If email and password are invalid or mismatched, **Item 4** will be shown with error message and user have to enter the fields again.
@@ -38,6 +43,7 @@ Besides, user can access to sign up page to register account by clicking on butt
   * When user enter wrong password or username: "Username or Password is incorrect!".
   * When user doesn't enter password: "Password can not be empty!".
   * When user doesn't enter both username and password just only show: "Username can not be empty!".
+
 * When user click on **Item 5**, user will be redirected to Sign up Page. 
 
 ## Error
