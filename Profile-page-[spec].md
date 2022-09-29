@@ -12,10 +12,13 @@ This page will show some information of user like: username, full name and a def
 
 
 ## Item description
+
 * **Item 1:** Setting button
+
 * **Item 2:** Profile button
 
 ## Item operations:
+
 * If user wants to access this page from another page, user can click **Item 1** the dropdown will be shown and user can click Profile button to access Profile page.
 
 
