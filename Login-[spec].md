@@ -53,8 +53,8 @@ Besides, user can access to sign up page to register account by clicking on butt
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-49ebed94-7fff-50b0-5534-d6d978fe6929"><div dir="ltr" style="margin-left:0.75pt;" align="left">
 
-Error code | Error message | Occur Condition | Note
--- | -- | -- | --
+Error code | Error message | Occur Condition 
+-- | -- | -- 
 L001 | Username or Password is incorrect ! | When the user input username or password incorrect |  
 L002 | Username can not be empty ! | When users don't enter their username. |  
 L003 | Password can not be empty ! | When users don't enter their password. |  
