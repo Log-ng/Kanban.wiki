@@ -12,12 +12,14 @@
 # Item descriptions
 	
 - **Item 1:** Setting icon
+
 - **Item 2:** Button logout
 
 # Operations
 
 - When Item 1 is clicked:
   - A list will appear a pop up.
+
 - When Item 2 is clicked: 
   - Local Storage will be deleted and returned to the Home page.
   - Redux store will return to default.
