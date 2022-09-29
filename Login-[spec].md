@@ -43,6 +43,7 @@ Besides, user can access to sign up page to register account by clicking on butt
   * When user enter wrong password or username: "Username or Password is incorrect!".
   * When user doesn't enter password: "Password can not be empty!".
   * When user doesn't enter both username and password just only show: "Username can not be empty!".
+  * If user tries to enter field again, **Item 4** will hidden.
 
 * When user click on **Item 5**, user will be redirected to Sign up Page. 
 
