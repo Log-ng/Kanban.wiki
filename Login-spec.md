@@ -1,10 +1,11 @@
 # Login
 
-## General
-None
-
 ### Screen
-[![image](https://www.linkpicture.com/q/login_fix.png)](https://www.linkpicture.com/view.php?img=LPic6331ce0d1bac2823015201)
+|      Site position   |      |
+| :-----------: |:-------------:|
+|    Screen | [![image](https://www.linkpicture.com/q/login_fix.png)](https://www.linkpicture.com/view.php?img=LPic6331ce0d1bac2823015201)    |
+|     Word management      |         | 
+
 
 
 
