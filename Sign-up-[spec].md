@@ -8,7 +8,9 @@
 
 
 ## Summary
+
 This page will be displayed when the user clicks the “Sign up” button on the Login page or the Home page. Users need to enter their username, password, fullname and confirm password then press "Next" button. Users can go to the Login page by clicking the "Login" text.
+
 ## Item descriptions
 * **Item 1:** Username input field.
 
@@ -25,6 +27,7 @@ This page will be displayed when the user clicks the “Sign up” button on the
 * **Item 7:** The link redirects to the Login page.
 
 ## Operations
+
 - When users access this page, if the user successfully registered, the user will be redirected to the Login page.
 
 - The user will type text to **Item 1** to enter username information. The username must be in 4 - 30 characters. If the user is longer than 30 characters or less 4 characters error message will be shown (after click **Item 6**).
