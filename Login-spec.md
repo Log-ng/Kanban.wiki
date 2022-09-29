@@ -1,6 +1,6 @@
 # Login
 
-### Screen
+## Screen
 |      Site position   |      |
 | :-----------: |:-------------:|
 |    Screen | [![image](https://www.linkpicture.com/q/login_fix.png)](https://www.linkpicture.com/view.php?img=LPic6331ce0d1bac2823015201)    |
@@ -39,4 +39,20 @@ Besides, user can access to sign up page to register account by clicking on butt
   * When user doesn't enter password: "Password can not be empty!".
   * When user doesn't enter both username and password just only show: "Username can not be empty!".
 * When user click on **Item 5**, user will be redirected to Sign up Page. 
+
+## Error
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-49ebed94-7fff-50b0-5534-d6d978fe6929"><div dir="ltr" style="margin-left:0.75pt;" align="left">
+
+Error code | Error message | Occur Condition | Note
+-- | -- | -- | --
+L001 | Username or Password is incorrect ! | When the user input username or password incorrect |  
+L002 | Username can not be empty ! | When users don't enter their username. |  
+L003 | Password can not be empty ! | When users don't enter their password. |  
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
