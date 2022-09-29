@@ -9,7 +9,7 @@
 
 ## Summary
 
-This page will be displayed when the user clicks the “Sign up” button on the Login page or the Home page. Users need to enter their username, password, fullname and confirm password then press "Next" button. Users can go to the Login page by clicking the "Login" text.
+This page will be displayed when the user clicks the “Sign up” button on the Login page or the Home page. Users need to enter their username, password, fullname and confirm password then press "Next" button. Users can go to the Login page by clicking the "Log in" text.
 
 ## Item descriptions
 * **Item 1:** Username input field.
