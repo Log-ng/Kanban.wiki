@@ -15,14 +15,17 @@ This is the first page. Users can click button login to access to the website or
 
 ## Item description
 * **Item 1:** Login button
+
 * **Item 2:** sign up button
 
 
 ## Item operations:
+
 * When user access this page:
   * If user has not logged in yet, this page will be shown.
   * If user has logged in, user will be redirected to Main page.
 
 * If user has an account and wants to access the website, click **Item 1** and user will be redirected to Login page.
+
 * If user wants to register an account, click **Item 2** and user will be redirected to Sign up page.
 
