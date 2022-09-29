@@ -54,8 +54,8 @@ This page will be displayed when the user clicks the “Sign up” button on the
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-49ebed94-7fff-50b0-5534-d6d978fe6929"><div dir="ltr" style="margin-left:0.75pt;" align="left">
 
-Error code | Error message | Occur Condition | Note
--- | -- | -- | --
+Error code | Error message | Occur Condition 
+-- | -- | -- 
 S001 | Username must be in 4 - 30 characters | When the user input username longer than 30 characters or less 4 characters.|  
 S002 | Fullname must be in 4 - 30 characters | When the user input fullname longer than 30 characters or less 4 characters. |  
 S003 | Password must be in 2 - 20 characters | When the user input password longer than 20 characters or less 2 characters. |  
