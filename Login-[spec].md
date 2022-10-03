@@ -28,7 +28,7 @@ Besides, user can access to sign up page to register account by clicking on butt
 ## Item operations:
 
 * When user access this page:
-  * If user has not logged in yet, this page will be shown. If user try to access another page, user will be redirected to Login page.
+  * If user has not logged in yet, this page will be shown.
   * If user has logged in, user will be redirected to Main page.
   * **Item 4** are hidden. If there is an error of username input field or password input filed **Item 4** will be shown.
 
@@ -42,7 +42,7 @@ Besides, user can access to sign up page to register account by clicking on butt
   * When user doesn't enter username: "Username can not be empty!".
   * When user enter wrong password or username: "Username or Password is incorrect!".
   * When user doesn't enter password: "Password can not be empty!".
-  * When user doesn't enter both username and password just only show: "Username can not be empty!".
+  * When user doesn't enter both username and password just only show: "Username can not be empty!" first.
   * If user tries to enter field again, **Item 4** will hidden.
 
 * When user click on **Item 5**, user will be redirected to Sign up Page. 
