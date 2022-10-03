@@ -35,8 +35,8 @@ Besides, user can access to sign up page to register account by clicking on butt
 * User enter username in **Item 1** and password in **Item 2**.
 
 * When user click on **Item 3**, login information will be sent for authentication.
-  * If email and password matched, user will be redirected to Main page.
-  * If email and password are invalid or mismatched, **Item 4** will be shown with error message and user have to enter the fields again.
+  * If username and password matched, user will be redirected to Main page.
+  * If username and password are invalid or mismatched, **Item 4** will be shown with error message and user have to enter the fields again.
 
 * **Item 4** message:
   * When user doesn't enter username: "Username can not be empty!".
