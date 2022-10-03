@@ -11,7 +11,7 @@
 
 
 ## Summary
-This is the first page. Users can click button login to access to the website or click button sign up to have a new account. 
+This is the first page. Users can click button login to access to the website or click button sign up to access to Sign up page to have a new account. 
 
 ## Item description
 * **Item 1:** Login button
