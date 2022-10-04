@@ -56,8 +56,8 @@ This page will be displayed when the user clicks the “Sign up” button on the
 
 Error code | Error message | Occur Condition 
 -- | -- | -- 
-S001 | Username must be in 4 - 30 characters | When the user input username longer than 30 characters or less 4 characters.|  
-S002 | Fullname must be in 4 - 30 characters | When the user input fullname longer than 30 characters or less 4 characters. |  
+S001 | Username must be in 4 - 30 characters and only letters and numbers are allowed. | When the user input username longer than 30 characters or less 4 characters or contains special characters or Space.|  
+S002 | Fullname must be in 4 - 30 characters and only letters and numbers are allowed. | When the user input fullname longer than 30 characters or less 4 characters or contains special characters. |  
 S003 | Password must be in 2 - 20 characters | When the user input password longer than 20 characters or less 2 characters. |  
 S004 | Password did not match confirmation ! | When the user input two fields password, confirm password unmatched !|  
 S005 | Username already exists ! | When the user input username exist. |  
