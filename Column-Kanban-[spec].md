@@ -38,5 +38,6 @@ This page will be displayed all column of a board
 
 - If the user click **Item 5** when user want create new column and enter title of new column.
 - Click **Item 6** to confirm add new card or click **Item 7** to close the form add new column.
+- User can drop and drag to sort column by to cick to each column to drag column.
 
 - All action will be call api to save immediately!
