@@ -1,4 +1,4 @@
-> **SeatMap Authentication**
+> **Kanban Authentication**
 >
 > How client connection to server
 
